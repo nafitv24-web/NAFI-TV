@@ -5523,8 +5523,8 @@
           "poster": "https://i.postimg.cc/jSLNzXgM/Bengali-Beats.png",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "https://live20.bozztv.com/giatvplayout7/giatv-209587/tracks-v1a1/mono.ts.m3u8" },
-            { "server_name": "Server 2", "url": "" }
+            { "server_name": "Server 1", "url": "https://playout.vidiyo.com/api/v1/streams/d2bdcf50874a2edd4c78a1d0b9da43c28eabf7bac3928ea3e5eab39eb695ecb8/master.m3u8" },
+            { "server_name": "Server 2", "url": "https://live20.bozztv.com/giatvplayout7/giatv-209587/tracks-v1a1/mono.ts.m3u8" }
           ]
         },
         {
