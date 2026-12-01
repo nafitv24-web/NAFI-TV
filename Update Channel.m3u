@@ -618,6 +618,22 @@
             { "server_name": "Server 2", "url": "" }
           ]
         },
+{ "title": "Vokta TV",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpCd0THxqhEQvHY6qVtZ02pXBnHxrQMMtjE79eQAm0bA&s",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://iptv.porosh.com.bd/tmp_hls/2a084e55c87b1ebcdaad1f62fdbbac8e/index.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
+{ "title": "CHD News24",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxLEjvv2Tca5WWYpMppxgIHpXYeUAKNKKkXpVmPqumIcPcFdeayxjL8D8&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://stream.chdnews24.tv/index.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
 { "title": "Jolsha Bangla",
           "poster": "https://i.supaimg.com/83afe636-c743-4025-87ea-6f9f3f10d71f/f0499487-db0c-431b-b345-cef9d8be7716.png",
           "description": "",
