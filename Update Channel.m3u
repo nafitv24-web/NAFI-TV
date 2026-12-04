@@ -609,7 +609,14 @@
     {
       "category_name": "NF IPTV",
       "movies": [
-
+{ "title": "SAMI TV",
+          "poster": "https://i.supaimg.com/83afe636-c743-4025-87ea-6f9f3f10d71f/2c43b63e-5d84-4699-bd7c-112bb7b2b7db.jpg",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://bdix.ottking.top:8082/Sami-TV-Web/index.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
 { "title": "KTV Bangla",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJFGeZ8tGgdc5D8U_6MxIRovkacT5XOq62-r7sVh5nMA&s=10",
           "description": "",
@@ -1014,14 +1021,7 @@
             { "server_name": "Server 2", "url": "" }
           ]
         },
-{ "title": "SAMI TV",
-          "poster": "https://i.supaimg.com/83afe636-c743-4025-87ea-6f9f3f10d71f/2c43b63e-5d84-4699-bd7c-112bb7b2b7db.jpg",
-          "description": "",
-          "sources": [
-            { "server_name": "Server 1", "url": "https://bdix.ottking.top:8082/Sami-TV/video.m3u8?token=Sami-TV" },
-            { "server_name": "Server 2", "url": "" }
-          ]
-        },
+
 
 
 { "title": "D24 Digital",
