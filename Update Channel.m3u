@@ -5471,9 +5471,12 @@
             { "server_name": "Server 2", "url": "" }
           ]
         },
-{
+
+
+
+  {
     "title": "Safeer TV",
-    "poster": "",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/safeer-tv-815e5f4a5adbf5a281a5.png",
     "description": "",
     "sources": [
       { "server_name": "Server 1", "url": "https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8" },
@@ -5559,8 +5562,397 @@
     "sources": [
       { "server_name": "Server 1", "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8" },
       { "server_name": "Server 2", "url": "" }
-]
+    ]
   },
+  {
+    "title": "Ahlulbayt TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/ahlulbayttv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://cd198.anystream.uk:8082/hls/abtv3ng/1_2/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Al Istiqama",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-istiqama.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Al Qamar",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-qamar.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://streamer3.premio.link/alqamar/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Al Quran Al Kareem TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-quran-al-kareem-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Al Sunnah Al Nabawiyah",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sunnah-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/tracks-v1a1/mono.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Al Wafa Tarim TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-wafa-tarim-tv-1751aa129e150565dedc.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Al-Ataba Al-Alawiya Quran TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://ktvlive.online/stream/hls/ch1.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Al-Mahdi TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-mahdi-tv-0df1ad3872fe2f9c36c9.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://iptv.almahditv.com/almahditv/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Al-Zahra TV Turkic",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-zahra-tv-turkic.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://live.al-zahratv.com/live/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Amozhgary TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amozhgary-tv-7ce77ef6727231d4a13b.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://app-live.org/live/3268334b/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "ARY QTV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ary-q-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_1080p.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Azan TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/azan-tv-15e8ac79.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/tracks-v1a1/mono.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Bahrain Quran",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bahrain-quran.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Deen TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/deen-tv-576p.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Dua Channel",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dua-channel.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://newyork.zeuscdn724.com/H9/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Eman Channel",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eman-tv-482a6c2567.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://cd198.anystream.uk:9092/web/emnhdweb/chunks.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Eslah TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eslah-tv-3e0843c21c45f06815df.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://eslahtvhls.wns.live/hls/stream.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "FGN Channel",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fgn-channel-457deb675633d43440bd.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "http://103.175.73.12:8080/live/856/856_0.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Hadi TV 1",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Hadi TV Dua",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://newyork.zeuscdn724.com:443/H9/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Huda TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/hudatv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Hyder TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hyder-tv-ab08d4568b.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://cdn.live247stream.com/hyder/tv/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "IBN TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ibn-tv-0402a2fa0cdbea5e1616.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "IBN TV Africa",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ibn-tv-africa-180192454973a1fd27fd.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "iPlus TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iplus-tv-8ceffb5eb0082526bdac.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Iqra Bangla",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Iqraa TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqraa-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Islam Channel Bangla",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/islam-channel-bangla.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://live-islamtv-bangla.simplestreamcdn.com/out/v1/islamchannel/islamtv-bangla/hls-ts/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Islam TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/islam-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Islamic TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/islamic-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Madani Channel Bangla",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madani-channel-bangla.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://tvsen7.aynaott.com/MadaniTV/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Madani TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madani-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://tvsen3.aynaott.com/z24qLsqV/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Makkah Live",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sunnah-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Makkah TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/makkah-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Medina Live",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/medina-live.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Muslim Network TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/muslim-network-tv-f5461dea18e8b5cad104.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://afghantv.app/hls2/muslimnetwork/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Noor TV UK",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/noor-tv-uk-3f02fb5d945b9e68f43d.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://sscsott.com/srt/noortvuk/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Peace TV Bangla",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-bangla.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Peace TV English",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-english.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v4a1/mono.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Peace TV Urdu",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-urdu.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Qatar Quran TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/qatar-quran-tv-abd79078b30c00731308.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Quran",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+    ]
+  },
+  {
+    "title": "Quran TV",
+    "poster": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png",
+    "description": "",
+    "sources": [
+      { "server_name": "Server 1", "url": "https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8" },
+      { "server_name": "Server 2", "url": "" }
+ ]
+  },
+
+
 
       {    "title": "Makkah Live",
           "poster": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive.jpg",
