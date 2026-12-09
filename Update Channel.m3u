@@ -41,7 +41,7 @@
           "poster": "https://i.ibb.co.com/k2R3QmKF/Picsart-24-10-21-19-38-26-976.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/tracks-v1a1/mono.ts.m3u8" },
             { "server_name": "S2", "url": "https://robitv.com/rn/http://103.141.70.136:8080//bdtv/restrem/11.m3u8" }
           ]
         },
