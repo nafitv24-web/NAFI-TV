@@ -2891,8 +2891,8 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9aCOiCY7QfWqNRfC4JNrmg0vHw4iCbDIDZEu29qL15w&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S 1", "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts" },
-            { "server_name": "S 2", "url": "http://192.142.27.104/live/play/TWtvNGJteEpSamxLVEZVcmNXNUhha2xxVVhWdVRsQjZlSEpvUVRGbE5pOWxkRE0yWkdoR1dGTmFRVDA9/373005" },
+            { "server_name": "S 1", "url": "http://live.balajibroadband.com:3500/live/3098.m3u8" },
+            { "server_name": "S 2", "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts" },
             { "server_name": "S 3", "url": "http://line.tivi-one.net/play/live.php?mac=A0:BB:3E:75:52:64&stream=373005&extension=m3u8" }
           ]
         },
@@ -2912,7 +2912,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvDpowLX0ySLDEgrjeX9CDw9CsSWFNk5VpWkoSy9JgoQ&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "https://sm-monirul.top/ultra/live.php?id=star_gold_2&sm=.m3u8" },
+            { "server_name": "Server 1", "url": "http://live.balajibroadband.com:3500/live/3096.m3u8" },
             { "server_name": "Server 2", "url": "http://107.167.16.138/stargold2/index.m3u8?token=test" }
           ]
         },
@@ -2930,8 +2930,8 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBV0w4GcdguhSryH-OUAGCbPB4m1t6U7A45R9_q3fMjA&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "http://rgkkw.live/live/4dfoydR2gZ/clever3still/210.ts" },
-            { "server_name": "Server 2", "url": "http://rgkkw.live/live/4dfoydR2gZ/clever3still/9376.ts" }
+            { "server_name": "Server 1", "url": "http://live.balajibroadband.com:3500/live/3097.m3u8" },
+            { "server_name": "Server 2", "url": "" }
           ]
         },
 {
