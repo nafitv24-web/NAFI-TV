@@ -2855,7 +2855,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8b2084eDCqL4ALdFimwE5MSO81HUYv36FVr6ejTbmPw&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "http://dvltv.cc/live/IPTV%20PROVIDER/IPTV.PROVIDER/18826" },
+            { "server_name": "Server 1", "url": "http://live.balajibroadband.com:3500/live/476.m3u8" },
             { "server_name": "Server 2", "url": "https://drk6xq0vhn.gpcdn.net/live/sony_max_sd_abr/index.m3u8" }
           ]
         },
@@ -2874,7 +2874,7 @@
           "description": "",
           "sources": [
             { "server_name": "Server 1", "url": "https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8" },
-            { "server_name": "Server 2", "url": "" }
+            { "server_name": "Server 2", "url": "http://live.balajibroadband.com:3500/live/483.m3u8" }
           ]
         },
 {
@@ -2984,7 +2984,7 @@
           "description": "",
           "sources": [
             { "server_name": "Server 1", "url": "http://markethelp1.com/live/sree1602/9196sree/98908.ts" },
-            { "server_name": "Server 2", "url": "" }
+            { "server_name": "Server 2", "url": "http://live.balajibroadband.com:3500/live/482.m3u8" }
           ]
         },
 {
@@ -3120,7 +3120,7 @@
           "description": "",
           "sources": [
             { "server_name": "Server 1", "url": "http://103.135.253.32:8080/PICTURE-HD/index.m3u8" },
-            { "server_name": "Server 2", "url": "" }
+            { "server_name": "Server 2", "url": "http://live.balajibroadband.com:3500/live/472.m3u8" }
           ]
         },
         {
@@ -4023,7 +4023,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCz6cWOEU0CB2EHYqiFBCmeYrj9ISP5fOk1096nLu6Hg&s=102",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "https://tvsen3.aynaott.com/Sports1/mono.m3u8" },
+            { "server_name": "Server 1", "url": "http://live.balajibroadband.com:3500/live/460.m3u8" },
             { "server_name": "Server 2", "url": "http://103.151.60.162:2122/play/a026/index.m3u8?hls" }
           ]
         },    
@@ -4032,8 +4032,8 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw25o-NivGcejyf6JqrlAW8Vg6CPlCCnO5nlAPu36WYQ&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "http://103.151.60.162:2122/play/a027/index.m3u8?hls" },
-            { "server_name": "Server 2", "url": "" }
+            { "server_name": "Server 1", "url": "http://live.balajibroadband.com:3500/live/461.m3u8" },
+            { "server_name": "Server 2", "url": "http://103.151.60.162:2122/play/a027/index.m3u8?hls" }
           ]
         },    
 {
