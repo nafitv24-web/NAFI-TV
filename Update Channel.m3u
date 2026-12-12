@@ -5038,7 +5038,8 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ0tqPBqxSn6GezRCxRme3pOKZC3MNK0ca8zAFj3RVfg&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Bangla 1", "url": "http://live.balajibroadband.com:3500/live/1345.m3u8" },
+            { "server_name": "Bangla 1", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/207.ts" },
+            { "server_name": "Hindi 1", "url": "http://live.balajibroadband.com:3500/live/1345.m3u8" },
             { "server_name": "HINDI", "url": "http://198.195.239.50:8095/sonic/index.m3u8" }
           ]
         },
@@ -5058,9 +5059,10 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgOC7DhvC2jDoJfUJT0duarqa1MXLmPz9E8RMnM0x3RQ&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts" },
-           { "server_name": "Server 1", "url": "http://my-king.net:7070/live/160145116653133/aO1ltsOFDzkWxPN/154858.ts" },
-            { "server_name": "Server 2", "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8" }
+            { "server_name": "S1", "url": "http://maxotts.maxdigitaltv.com/x-media/C41/master.m3u8" },
+           { "server_name": "S2", "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts" },
+           { "server_name": "S3", "url": "http://my-king.net:7070/live/160145116653133/aO1ltsOFDzkWxPN/154858.ts" },
+            { "server_name": "S4", "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8" }
           ]
         },
 {
