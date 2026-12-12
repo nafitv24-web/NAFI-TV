@@ -1096,8 +1096,8 @@
           "poster": "https://i.ibb.co.com/SXmSmg7r/Picsart-24-10-25-16-26-31-042.webp",
           "description": "",
           "sources": [
-          { "server_name": "S1", "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8" },
-           { "server_name": "S2", "url": "http://dvltv.cc/live/IPTV%20PROVIDER/IPTV.PROVIDER/450" },
+          { "server_name": "S1", "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98884.ts" },
+           { "server_name": "S2", "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8" },
            { "server_name": "S3", "url": "http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8" },
            { "server_name": "S4", "url": "http://103.151.60.162:2122/play/a00x/index.m3u8" },
            { "server_name": "S5", "url": "https://bold-sky-a350.tasinazad234.workers.dev/stream/btv/playlist.m3u8?expires=1791448428&sig=ltITtuOW0aZx4JjzYjnWm2qPnGEdUyFfTK6Q5nKdDTw" },
