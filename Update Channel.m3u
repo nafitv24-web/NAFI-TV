@@ -5030,7 +5030,7 @@
           "sources": [
             { "server_name": "Server 1", "url": "http://live.balajibroadband.com:3500/live/1341.m3u8" },
              { "server_name": "Server 2", "url": "http://livetv.akr4m.com:8080/bdtv/restrem/53.m3u8" },
-            { "server_name": "Server 3", "url": "" }
+            { "server_name": "Hindi", "url": "http://maxotts.maxdigitaltv.com/x-media/C186/master.m3u8" }
           ]
         },
        {
