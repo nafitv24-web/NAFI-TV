@@ -2903,10 +2903,10 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg4tFcXA9RLE-xLf2trV2orWJtK7PT2CzU8AeT-drS7A&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "http://rgkkw.live/live/4dfoydR2gZ/clever3still/98858.ts" },
+            { "server_name": "Server 1", "url": "http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8" },
             { "server_name": "Server 2", "url": "http://livetv.akr4m.com:8080/bdtv/restrem/45.m3u8" },
             { "server_name": "Server 3", "url": "https://robitv.com/rn/http://103.141.70.136:8080//bdtv/restrem/45.m3u8" },
-            { "server_name": "Server 4", "url": "http://dvltv.cc/live/IPTV%20PROVIDER/IPTV.PROVIDER/2172" }
+            { "server_name": "Server 4", "url": "http://rgkkw.live/live/4dfoydR2gZ/clever3still/98858.ts" }
           ]
         },
 {
