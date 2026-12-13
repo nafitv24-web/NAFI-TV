@@ -3,7 +3,116 @@
     {
       "category_name": "BANGLA",
       "movies": [
-      
+{
+          "title": "Domm Bangla Movie",
+          "language": "Bangla",
+          "year": "2026",
+          "rating": "8.0",
+          "poster": "https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_199j1779281825.jpg",
+          "description": " বিদেশ গিয়ে আটকা পড়া কাহিনী ও ড্রামা/মুভি।",
+          "sources": [
+            {
+              "server_name": "Server 1",
+              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/0b9e8b9927ca412b11d02e786aa96c1b?token=1787810400-7cbda7bded887563a9b2dd86fc2f4b8e8e7fd7ba"
+            }
+          
+          ]
+        },
+        {
+          "title": "Prince Once Upon a Time in Dhaka Bangla Movie",
+          "language": "Bangla",
+          "year": "2026",
+          "rating": "8.0",
+          "poster": "https://image.tmdb.org/t/p/original/1CTw5gGz4GrWyCYjPBuf2VdjTsv.jpg",
+          "description": " একশন ও ড্রামা/মুভি।",
+          "sources": [
+            {
+              "server_name": "Server 1",
+              "url": "https://oracle-store.b-cdn.net/PipraV2/video-1791647658855-4527da73-b501-4c3b-8646-b09e15f6de84.mp4"
+            }
+          
+          ]
+        },
+        
+        {
+          "title": "Rajkumar Bangla Movie",
+          "language": "Bangla",
+          "year": "2026",
+          "rating": "8.0",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN5Ig70nyMCWUf5_cULvLYKRzBkuRzr24HUKIKJyJgVQ&s=10",
+          "description": " একশন ও ড্রামা/মুভি।",
+          "sources": [
+            {
+              "server_name": "Server 1",
+              "url": "https://oracle-store.b-cdn.net/PipraV2/video-1791646334966-d5b6f274-dfc4-4d1e-ab2e-04c8769f5e3f.mp4"
+            }
+          
+          ]
+        },
+        {
+          "title": "Bonolota Express Bangla Movie",
+          "language": "Bangla",
+          "year": "2026",
+          "rating": "8.0",
+          "poster": "https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_4i601779559231.jpg",
+          "description": "ফ্যামিলি রোমান্টিক ড্রামা/মুভি।",
+          "sources": [
+            {
+              "server_name": "Server 1",
+              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/a8af614b8358396b07b802d3a3febdee?token=1787810400-096791e3204022652d612ad7ec21aad6bf66f13e"
+            }
+          
+          ]
+        },
+        {
+          "title": "Naqaab Bangla Movie",
+          "language": "Bangla",
+          "year": "2024",
+          "rating": "8.0",
+          "poster": "https://image.tmdb.org/t/p/original/qiTGv1f1rGHk4f6QuAKiYmC0j1p.jpg",
+          "description": " একশন হরর ও ড্রামা/মুভি।",
+          "sources": [
+            {
+              "server_name": "Server 1",
+              "url": "https://fast.movielinkbd.app/5a7b789698b0ad034dbbbe0838aaedde?token=1788566400-b8295db545240a7083bd12a449ab7873b9da9a35"
+            }
+          
+          ]
+        },
+        {
+          "title": "Dhumketu Bangla Movie",
+          "language": "Bangla",
+          "year": "2026",
+          "rating": "7.0",
+          "poster": "https://m.media-amazon.com/images/M/MV5BMTY3NzM4Y2ItOTE5NC00ZGZmLThkZTQtYTkyMGU0NmExZThmXkEyXkFqcGc@._V1_.jpg",
+          "description": "ফ্যামিলি রোমান্টিক ড্রামা/মুভি।",
+          "sources": [
+            {
+              "server_name": "Server 1",
+              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/018e2558e56daa98c617778a06efbe34?token=1787810400-e8cb2593a4126673199f0e68ff22e848a20eb257"
+            }
+          
+          ]
+        },
+        {
+          "title": "Malik Bangla Movie",
+          "language": "Bangla",
+          "year": "2026",
+          "rating": "8.0",
+          "poster": "https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_hlbd1785868207.jpg",
+          "description": "ঐতিহাসিক অ্যাকশন ও ড্রামা সিরিজ/মুভি।",
+          "sources": [
+            {
+              "server_name": "Server 1",
+              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/media/vzKzmYxq/main?token=1787594400-556c1f82383ddb30141b3970c42473527427b411"
+            },
+            {
+              "server_name": "Server 2",
+              "url": "https://2952d5e4489b9c83caf6be16ab27f1c6.r2.cloudflarestorage.com/july2026/media/vzKzmYxq/main?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=7761db32e80c0c13b61cbf02ddda3d78%2F20260824%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260824T181304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e96c8bc1b3af5cc0a2988def6016f65b215f70ffe0b5ac816715a1f4ea6f53c"
+            }
+          ]
+        },
+        
         {
           "title": "MacGyver Bangla Dubbed",
           "language": "Bangla Dubbed",
@@ -294,114 +403,8 @@
           
           ]
         },
-        {
-          "title": "Domm Bangla Movie",
-          "language": "Bangla",
-          "year": "2026",
-          "rating": "8.0",
-          "poster": "https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_199j1779281825.jpg",
-          "description": " বিদেশ গিয়ে আটকা পড়া কাহিনী ও ড্রামা/মুভি।",
-          "sources": [
-            {
-              "server_name": "Server 1",
-              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/0b9e8b9927ca412b11d02e786aa96c1b?token=1787810400-7cbda7bded887563a9b2dd86fc2f4b8e8e7fd7ba"
-            }
-          
-          ]
-        },
-        {
-          "title": "Prince Once Upon a Time in Dhaka Bangla Movie",
-          "language": "Bangla",
-          "year": "2026",
-          "rating": "8.0",
-          "poster": "https://image.tmdb.org/t/p/original/1CTw5gGz4GrWyCYjPBuf2VdjTsv.jpg",
-          "description": " একশন ও ড্রামা/মুভি।",
-          "sources": [
-            {
-              "server_name": "Server 1",
-              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/9e46cd6cfdc92ddd479302742d933f81?token=1787810400-bccf7954f813d9c1060a77f10f01a94b75c126d7"
-            }
-          
-          ]
-        },
-        {
-          "title": "Rakkhosh Bangla Movie",
-          "language": "Bangla",
-          "year": "2026",
-          "rating": "8.0",
-          "poster": "https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_im9v1779295428.jpg",
-          "description": " একশন ও ড্রামা/মুভি।",
-          "sources": [
-            {
-              "server_name": "Server 1",
-              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/c42c02a3dc63ab91ba3f8f2f155fe80e?token=1787810400-d67ba9a704a368d88c1e56fc026bc0ebcdc95297"
-            }
-          
-          ]
-        },
-        {
-          "title": "Bonolota Express Bangla Movie",
-          "language": "Bangla",
-          "year": "2026",
-          "rating": "8.0",
-          "poster": "https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_4i601779559231.jpg",
-          "description": "ফ্যামিলি রোমান্টিক ড্রামা/মুভি।",
-          "sources": [
-            {
-              "server_name": "Server 1",
-              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/a8af614b8358396b07b802d3a3febdee?token=1787810400-096791e3204022652d612ad7ec21aad6bf66f13e"
-            }
-          
-          ]
-        },
-        {
-          "title": "Naqaab Bangla Movie",
-          "language": "Bangla",
-          "year": "2024",
-          "rating": "8.0",
-          "poster": "https://image.tmdb.org/t/p/original/qiTGv1f1rGHk4f6QuAKiYmC0j1p.jpg",
-          "description": " একশন হরর ও ড্রামা/মুভি।",
-          "sources": [
-            {
-              "server_name": "Server 1",
-              "url": "https://fast.movielinkbd.app/5a7b789698b0ad034dbbbe0838aaedde?token=1788566400-b8295db545240a7083bd12a449ab7873b9da9a35"
-            }
-          
-          ]
-        },
-        {
-          "title": "Dhumketu Bangla Movie",
-          "language": "Bangla",
-          "year": "2026",
-          "rating": "7.0",
-          "poster": "https://m.media-amazon.com/images/M/MV5BMTY3NzM4Y2ItOTE5NC00ZGZmLThkZTQtYTkyMGU0NmExZThmXkEyXkFqcGc@._V1_.jpg",
-          "description": "ফ্যামিলি রোমান্টিক ড্রামা/মুভি।",
-          "sources": [
-            {
-              "server_name": "Server 1",
-              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/018e2558e56daa98c617778a06efbe34?token=1787810400-e8cb2593a4126673199f0e68ff22e848a20eb257"
-            }
-          
-          ]
-        },
-        {
-          "title": "Malik Bangla Movie",
-          "language": "Bangla",
-          "year": "2026",
-          "rating": "8.0",
-          "poster": "https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_hlbd1785868207.jpg",
-          "description": "ঐতিহাসিক অ্যাকশন ও ড্রামা সিরিজ/মুভি।",
-          "sources": [
-            {
-              "server_name": "Server 1",
-              "url": "https://pub-538edaef4a1246c989cd0c69ae08ce40.r2.dev/media/vzKzmYxq/main?token=1787594400-556c1f82383ddb30141b3970c42473527427b411"
-            },
-            {
-              "server_name": "Server 2",
-              "url": "https://2952d5e4489b9c83caf6be16ab27f1c6.r2.cloudflarestorage.com/july2026/media/vzKzmYxq/main?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=7761db32e80c0c13b61cbf02ddda3d78%2F20260824%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260824T181304Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=0e96c8bc1b3af5cc0a2988def6016f65b215f70ffe0b5ac816715a1f4ea6f53c"
-            }
-          ]
-        },
+        
+        
         
         {
           "title": "Moyurakkhi Bangla Movie",
