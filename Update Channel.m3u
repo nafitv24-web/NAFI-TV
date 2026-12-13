@@ -64,9 +64,9 @@
           "poster": "https://i.ibb.co.com/JDkcwPP/Picsart-24-10-22-13-58-43-282.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts" },
-            { "server_name": "S2", "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8" },
-            { "server_name": "S3", "url": "" },
+            { "server_name": "S1", "url": "https://chitra24.com/channel_settings.php?action=play_secure_stream&id=0a1e0a1f1ae99708f94bf42e3ed8a964&mobile=00000000000&device_id=TRIAL&exp=1797137735&sig=d82cdbf266c7c2bc5a7aa967ede2ee81&stream=live.m3u8" },
+            { "server_name": "S2", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts" },
+            { "server_name": "S3", "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8" },
            { "server_name": "S4", "url": "" },
            { "server_name": "S5", "url": "" }
           ]
