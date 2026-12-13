@@ -19,6 +19,21 @@
           ]
         },
         {
+          "title": "Desu7 Bangla Movie",
+          "language": "Bangla",
+          "year": "2026",
+          "rating": "8.0",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiVQ3U3uGxqlK4XTunoKUjLxiHTyeLowUdlSXvEsZtgQ&s=10",
+          "description": " কাহিনী ও ড্রামা/মুভি।",
+          "sources": [
+            {
+              "server_name": "Server 1",
+              "url": "http://amaderftp.net/media-proxy.php?u=http%3A%2F%2F172.200.200.2%2Fmovies%2FIndian%2520Bangla%2Fnew%2FDeSu%25207%2520%25282026%2529%2FDeSu%25207.mp4"
+            }
+          
+          ]
+        },
+        {
           "title": "Prince Once Upon a Time in Dhaka Bangla Movie",
           "language": "Bangla",
           "year": "2026",
