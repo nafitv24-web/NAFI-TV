@@ -628,6 +628,14 @@
             { "server_name": "Server 2", "url": "" }
           ]
         },
+{ "title": "Jagoroni Tv",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8oSJVhKn_F6PMEOMbjSiLKdHVUtMSDf1dc0raU2QWHg&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://live.jagoroni.tv/stream/index.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
 { "title": "Vokta TV",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpCd0THxqhEQvHY6qVtZ02pXBnHxrQMMtjE79eQAm0bA&s",
           "description": "",
