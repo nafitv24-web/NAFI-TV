@@ -260,9 +260,10 @@
           "poster": "https://i.ibb.co.com/wFyZ7nnD/Picsart-25-11-17-13-42-58-759.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://drk6xq0vhn.gpcdn.net/live/channel_1_hd_abr/index.m3u8" },
-            { "server_name": "S2", "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8" },
-            { "server_name": "S3", "url": "https://stream.ottplus.live/live/channel_1_hd_abr/index.m3u8" }
+            { "server_name": "S1", "url": "https://chitra24.com/channel_settings.php?action=play_secure_stream&id=0e649f67996b551320467c1235382769&mobile=00000000000&device_id=TRIAL&exp=1797137735&sig=c7ce1b94bff36ab39da7a91500cb1da5&stream=live.m3u8" },
+            { "server_name": "S2", "url": "https://drk6xq0vhn.gpcdn.net/live/channel_1_hd_abr/index.m3u8" },
+            { "server_name": "S3", "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8" },
+            { "server_name": "S4", "url": "https://stream.ottplus.live/live/channel_1_hd_abr/index.m3u8" }
           ]
         },
         {
