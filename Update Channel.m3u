@@ -334,8 +334,9 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8kTOl8Km81-CLBeJPhT6IV7qzcevpagYV0J23MEE8qA&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://mtv.sunplex.live/MAASRANGA/index.m3u8" },
-            { "server_name": "S2", "url": "http://tvsen5.aynascope.net/maasrangatv/index.m3u8" }
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8" },
+            { "server_name": "S2", "url": "https://mtv.sunplex.live/MAASRANGA/index.m3u8" },
+            { "server_name": "S3", "url": "http://tvsen5.aynascope.net/maasrangatv/index.m3u8" }
           ]
         },
         {
@@ -343,7 +344,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhkJZDMej0M1uEKqjgiJku-Iu4EZI4DVTZErRSP4w8dw&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/tracks-v1a1/mono.ts.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8" },
             { "server_name": "S2", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8" }
           ]
         },
@@ -352,8 +353,9 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyweNyHQvLTNxJB-L0JLBGSWR-xOl2Nujco0-weaKgJQ&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8" },
-            { "server_name": "S2", "url": "https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8" }
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8" },
+            { "server_name": "S2", "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8" },
+            { "server_name": "S3", "url": "https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8" }
           ]
         },
         {
