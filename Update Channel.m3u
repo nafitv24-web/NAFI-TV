@@ -52,9 +52,10 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGFVQX3hXUtTTgwmRcWrehYFkfjeSiyHSSn1OCbWR6Yg&s",
           "description": "",
           "sources": [
-           { "server_name": "S1", "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8" },
-           { "server_name": "S2", "url": "https://robitv.com/rn/http://103.141.70.136:8080//bdtv/restrem/13.m3u8" },
-            { "server_name": "S3", "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8" }
+           { "server_name": "S1", "url": "http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BTV.NEWS&sm=.m3u8" },
+           { "server_name": "S2", "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8" },
+           { "server_name": "S3", "url": "https://robitv.com/rn/http://103.141.70.136:8080//bdtv/restrem/13.m3u8" },
+            { "server_name": "S4", "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8" }
           ]
         },
 
@@ -64,9 +65,9 @@
           "poster": "https://i.ibb.co.com/JDkcwPP/Picsart-24-10-22-13-58-43-282.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8" },
+            { "server_name": "S1", "url": "http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SOMOY.TV.HD&sm=.m3u8" },
             { "server_name": "S2", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts" },
-            { "server_name": "S3", "url": "" },
+            { "server_name": "S3", "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8" },
            { "server_name": "S4", "url": "" },
            { "server_name": "S5", "url": "" }
           ]
