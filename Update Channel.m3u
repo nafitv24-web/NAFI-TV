@@ -276,8 +276,7 @@
           "sources": [
             { "server_name": "S1", "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/tracks-v1a1/mono.m3u8" },
            { "server_name": "S2", "url": "https://iptvlive.ahmed-bd-org.workers.dev/star-news-2/index.m3u8" },
-          { "server_name": "S3", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/tracks-v1a1/mono.m3u8" },
-          
+          { "server_name": "S3", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts" },
            { "server_name": "S4", "url": "https://bold-sky-a350.tasinazad234.workers.dev/stream/starnews/playlist.m3u8?expires=1790862478&sig=UyhTOxMA9KTKhCNjNRXrr0ilK8VdK8C3yOVhIkT3iHc" }
           ]
         },
