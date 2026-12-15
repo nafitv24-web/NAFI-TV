@@ -1110,11 +1110,11 @@
           "poster": "https://i.ibb.co.com/SXmSmg7r/Picsart-24-10-25-16-26-31-042.webp",
           "description": "",
           "sources": [
-          { "server_name": "S1", "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98884.ts" },
+          { "server_name": "S1", "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=10c9c1c7c53804b1491089e31bc759b3a3f2" },
            { "server_name": "S2", "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8" },
-           { "server_name": "S3", "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/23304.ts" },
-           { "server_name": "S4", "url": "" },
-           { "server_name": "S5", "url": "K6Q5nKdDTw" },
+           { "server_name": "S3", "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98884.ts" },
+           { "server_name": "S4", "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/23304.ts" },
+           { "server_name": "S5", "url": "" },
             { "server_name": "S6", "url": "" }
           ]
         },
