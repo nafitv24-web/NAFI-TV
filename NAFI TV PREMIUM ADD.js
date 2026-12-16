@@ -126,5 +126,6 @@ window.NAFI_VOUCHERS = [
   { phone: "01812914216", voucher: "1416", expiry: "2026-12-31", active: true },
   { phone: "01632747215", voucher: "7472", expiry: "2026-12-31", active: true },
   { phone: "01719663434", voucher: "1934", expiry: "2026-12-31", active: true },
-  { phone: "01767067339", voucher: "6733", expiry: "2026-12-31", active: true }
+  { phone: "01767067339", voucher: "6733", expiry: "2026-12-31", active: true },
+  { phone: "01624479649", voucher: "7964", expiry: "2026-12-31", active: true }
 ];
