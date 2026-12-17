@@ -21,7 +21,7 @@
           "sources": [
             { "server_name": "S1", "url": "https://stream-through-spark.lovable.app/api/proxy?u=http%3A%2F%2Fs1.sm-monirul.top%2F%40sm_iptv_bd%2Flive.php%3Fs%3DUW27dGbXklJ6ccxYxjIHg2wftJ1W628M0vtcbBNOKhVaBUbwz73_XZzMQ3p7P5eIdxYC-0gZKrMi3jEnIEXhWD1MiP4wcxJvLD9YHmfgi_edIyxJctGUyMhDalpLq0fj95Y4ecnClvoaH7nHjGlZ3w%26sm%3D.m3u8" },
             { "server_name": "S2", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts" },
-           { "server_name": "S3", "url": "https://server420.ziboplay.info/nagorik_r/index.m3u8" },
+           { "server_name": "S3", "url": "https://server420.ziboplay.info/nagorik_r/tracks-v1a1/mono.m3u8" },
            { "server_name": "S4", "url": "http://dvltv.cc:80/play/g6XbMkMeftOin-4aMoX8bhLO6Ut946rePoDtMxQqQK4/ts" },
            { "server_name": "S5", "url": "https://box.bbaria.net:8083/Nagorik_TV/video.m3u8" }
           ]
