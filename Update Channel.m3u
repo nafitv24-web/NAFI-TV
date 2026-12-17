@@ -102,7 +102,7 @@
           "poster": "https://i.ibb.co.com/n88NXrTz/Picsart-24-10-18-14-57-35-170.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8" },
             { "server_name": "Server 2", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8" }
           ]
         },
@@ -123,7 +123,7 @@
           "poster": "https://i.ibb.co.com/Q53pd8Y/Picsart-24-10-18-14-34-53-452.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/tracks-v1a1/mono.ts.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8" },
             { "server_name": "Server 2", "url": "https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8" }
           ]
         },
@@ -143,7 +143,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpK4mqm72tmdh9tzERY-AqJMXChBzn5r--DhbrrSFTAA&s",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/tracks-v1a1/mono.ts.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8" },
             { "server_name": "Server 2", "url": "https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8" }
           ]
         },
@@ -174,7 +174,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl_P0ZWFsplEbZmV5X0Il_deNFJyvwd6FT-ZifYNCOYQ&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/da6WMXAk/index.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8" },
             { "server_name": "S2", "url": "http://livetv.akr4m.com:8080/bdtv/restrem/6.m3u8" }
           ]
         },
@@ -183,7 +183,7 @@
           "poster": "https://i.ibb.co.com/RGKb7KqL/Picsart-24-10-22-17-24-17-694.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8" },
             { "server_name": "S2", "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8" }
           ]
         },
@@ -233,7 +233,7 @@
           "description": "",
           "sources": [
             { "server_name": "S1", "url": "https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/tracks-v1a1/mono.ts.m3u8" },
-            { "server_name": "S2", "url": "http://tvsen5.aynascope.net/RtvHD/index.m3u8" }
+            { "server_name": "S2", "url": "https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8" }
           ]
         },
         {
@@ -305,7 +305,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdtWbQSUZ65Ajb8YPY77g-JJQOGk18MK1qj6Z39PVUmQ&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/tracks-v1a1/mono.ts.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8" },
             { "server_name": "S2", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8" }
           ]
         },
@@ -314,7 +314,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGbDLPUDi7fxIB8ownjWjBybtcxZHcQjHgfeZFy2WDnA&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8" },
+            { "server_name": "Server 1", "url": "https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8" },
             { "server_name": "Server 2", "url": "" }
           ]
         },
@@ -324,8 +324,8 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJsPttAQrRl0mE2Z9bTyIy4684cJTfjITJyrPR_0JCgA&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8" },
-            { "server_name": "S2", "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/0_1/index.m3u8" }
+            { "server_name": "S1", "url": "https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8" },
+            { "server_name": "S2", "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8" }
           ]
         },
         {
@@ -352,7 +352,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyweNyHQvLTNxJB-L0JLBGSWR-xOl2Nujco0-weaKgJQ&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8" },
             { "server_name": "S2", "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8" },
             { "server_name": "S3", "url": "https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8" }
           ]
@@ -403,7 +403,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKaejVEpsvAROAHegcTGDV_Urk2sMSsnnX2ZQn_2M2Bg&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8" },
             { "server_name": "S2", "url": "" }
           ]
         },
@@ -412,7 +412,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw1UNz8qtPXHkzy_MkX8s4NwzCBqO4lHpZWig3oCT3sA&s=10",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8" },
+            { "server_name": "Server 1", "url": "https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8" },
             { "server_name": "Server 2", "url": "" }
           ]
         },
@@ -458,7 +458,7 @@
           "poster": "https://i.postimg.cc/xdj4TwHX/20240822-230629.png",
           "description": "",
           "sources": [
-            { "server_name": "Server 1", "url": "https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8" },
+            { "server_name": "Server 1", "url": "https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8" },
             { "server_name": "Server 2", "url": "" }
           ]
         },
