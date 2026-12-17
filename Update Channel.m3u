@@ -42,7 +42,7 @@
           "poster": "https://i.ibb.co.com/k2R3QmKF/Picsart-24-10-21-19-38-26-976.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/tracks-v1a1/mono.ts.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8" },
             { "server_name": "S2", "url": "https://robitv.com/rn/http://103.141.70.136:8080//bdtv/restrem/11.m3u8" }
           ]
         },
@@ -65,7 +65,7 @@
           "poster": "https://i.ibb.co.com/JDkcwPP/Picsart-24-10-22-13-58-43-282.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8" },
             { "server_name": "S2", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts" },
             { "server_name": "S3", "url": "https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8" },
            { "server_name": "S4", "url": "http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SOMOY.TV.HD&sm=.m3u8" },
@@ -252,7 +252,7 @@
           "poster": "https://i.ibb.co.com/xqMZqHCk/Picsart-24-10-18-14-50-35-994.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/tracks-v1a1/mono.ts.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8" },
          { "server_name": "S2", "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8" },
           { "server_name": "S3", "url": "https://playztv-apps.pages.dev/ananda-tv/index.m3u8" }
           ]
@@ -431,7 +431,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC56WaiJPnxyGZUYP87mJldQZMhAapKLbs0J2Q0pSLpw&s=10",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8" },
+            { "server_name": "S1", "url": "https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8" },
             { "server_name": "S2", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8" }
           ]
         },
@@ -3022,6 +3022,15 @@
         },
 
 {
+          "title": "Gold Mines",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHDVsYYpuRheYBZE37qL-3E_FaK7pYeBI2LMZpiodVGw&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
+{
           "title": "Gold Mines Movie",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO8yRxIScSEP0VRagzi8HM8ZUT-r0lsvVA3_C5zIl0zOGxrrdV28uKk483&s=10",
           "description": "",
@@ -3299,7 +3308,7 @@
     "description": "",
     "sources": [
       { "server_name": "Server 1", "url": "https://fta.ektv.in/live/54/54_0.m3u8" },
-      { "server_name": "Server 2", "url": "" }
+      { "server_name": "Server 2", "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8" }
     ]
   },
   {
