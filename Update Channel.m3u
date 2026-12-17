@@ -19,10 +19,10 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-kb5MBvGaZ-CVtpYi2vM2Zy0LERvZSRlKNgyT1Zl3zw&s",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "http://dvltv.cc:80/play/g6XbMkMeftOin-4aMoX8bhLO6Ut946rePoDtMxQqQK4/ts" },
+            { "server_name": "S1", "url": "https://server420.ziboplay.info/nagorik_r/tracks-v1a1/mono.m3u8" },
             { "server_name": "S2", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts" },
            { "server_name": "S3", "url": "https://box.bbaria.net:8083/Nagorik_TV/video.m3u8" },
-           { "server_name": "S4", "url": "" },
+           { "server_name": "S4", "url": "http://dvltv.cc:80/play/g6XbMkMeftOin-4aMoX8bhLO6Ut946rePoDtMxQqQK4/ts" },
            { "server_name": "S5", "url": "" }
           ]
         },
