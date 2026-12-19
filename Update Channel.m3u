@@ -1202,11 +1202,11 @@
           "poster": "https://i.ibb.co.com/TB4KCwv8/Picsart-24-10-22-04-38-57-770.webp",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "http://dvltv.cc/live/IPTV%20PROVIDER/IPTV.PROVIDER/161685" },
-            { "server_name": "S2", "url": "http://27.124.71.27/Sony_Aath/tracks-v1a1/mono.m3u8" },
-           { "server_name": "S3", "url": "http://app-zibo-play40.tvhunter.top/newr/SONY.AAT.m3u8" },
-           { "server_name": "S4", "url": "https://digitalotthub.com/tv/toffee-by-maruf/live.php?id=sonyaath&e=.m3u8" },
-          { "server_name": "S5", "url": "https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8" }
+            { "server_name": "S1", "url": "https://tab.tabtvpro.workers.dev/stream/oqsJYZUjwXoUD8sPZakLJGUtJqHVvzUTqhjJ6FQRa35JK2bvOsHPtgmQSYAMA2bi7B7XY4Svj5upFPpaNlrVhU7jG7br5doZ0wYxPs5W4KxdmEyprMtUAz0gR84yB9da392eYSbf3UZCaX6Tpt-b" },
+            { "server_name": "S2", "url": "" },
+           { "server_name": "S3", "url": "" },
+           { "server_name": "S4", "url": "" },
+          { "server_name": "S5", "url": "" }
           ]
         },
         {
