@@ -5062,6 +5062,7 @@
           "description": "",
           "sources": [
             { "server_name": "Bangla 1", "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/207.ts" },
+            { "server_name": "Bangla 2", "url": "http://tv.cloudcdn.me/live.ts?channelId=90243&deviceMac=00:1A:79:F2:0F:96" },
             { "server_name": "Hindi 1", "url": "http://live.balajibroadband.com:3500/live/1345.m3u8" },
             { "server_name": "HINDI", "url": "http://198.195.239.50:8095/sonic/index.m3u8" }
           ]
@@ -5073,7 +5074,7 @@
           "sources": [
             { "server_name": "Server 1", "url": "https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8" },
             { "server_name": "Server 1", "url": "https://tv5.genatuz070.workers.dev/cdn/live/sonyyay/playlist.m3u8?hdnea=exp=1789749072~acl=/*~id=77586620034595063037124894171057~hmac=d9e26e59b4fd226153a12382086295483ace2d2e972f6ae9e79bb844da2d51b8" },
-            
+            4
 { "server_name": "Server 2", "url": "https://stream.ottplus.live/live/sony_yay_abr/live/sony_yay_720/chunks.m3u8" }
           ]
         },
