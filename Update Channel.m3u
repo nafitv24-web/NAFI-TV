@@ -2784,8 +2784,8 @@
           "sources": [
             { "server_name": "S1", "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/BANGLA/DiscoveryBD.m3u8" },
            { "server_name": "S2", "url": "http://9176014.j01m.cc/live/KS3PZD49/XQT4RR4X/171483.ts?token=ShoJV0NcEgMVXlcFVARVCAQEA1ZTAlRcBQYGBQ4DUAYDCFIHVAxVXw8aSUEXREVVBwg6DFUXC1UEBAReCxlAEEJdE2lZUBIDFQFUVFIABgRESUcRWFhURgkEB18MDFJWAQ1YGhJEWV0VAkdSUQkEB19UR0kTUEkQVkdeB1RqBgBHUQJTEg5eTFtUSUELXmhUAwgEC1UXC0YCFxxEUUYSRwtWFFpcGBJbXkwXAhBVFQpEV1FXABcdRlBaRQhMRxtHCxojchIYElxPTAANF1lYXkRfRxFCFx1GWkZvFF1GFhdUWQxTQhYKGwcaSUEJUU9vBQoLC1RWRQ1cW0NEAhdTRx0aDFleXURWRWcVCgASDRJXUFZXAgMBRk4=" },
-           { "server_name": "S3", "url": "http://line.mag7070.eu/play/live.php?mac=00:1B:79:39:03:73&stream=908684&extension=m3u8" },
-           { "server_name": "S4", "url": "http://202.70.146.135:8000/play/a05z/index.m3u8" },
+           { "server_name": "S3", "url": "http://s1.sm-monirul.top/@sm_iptv_bd/stream.php?id=DISCOVERY.HD&sm=.m3u8" },
+           { "server_name": "S4", "url": "http://line.mag7070.eu/play/live.php?mac=00:1B:79:39:03:73&stream=908684&extension=m3u8" },
             { "server_name": "S5", "url": "https://stream.ottplus.bd/live/discovery_sd_abr/index.m3u8" }
           ]
         },
@@ -2830,6 +2830,7 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGxIIukW9eT9TeQOKF16V_bx6pmW9Y63oo8yBGMYEgjw&s=10",
           "description": "",
           "sources": [
+            { "server_name": "Bangla S", "url": "http://s1.sm-monirul.top/@sm_iptv_bd/stream.php?id=NATGEO.HD&sm=.m3u8" },
             { "server_name": "Server 1", "url": "https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8" },
             { "server_name": "Server 2", "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98874.ts" }
           ]
