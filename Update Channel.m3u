@@ -520,8 +520,7 @@
           "description": "",
           "sources": [
             { "server_name": "Server 1", "url": "link" },
-            { "server_name": "Server 2", "url": "
-" }
+            { "server_name": "Server 2", "url": "" }
           ]
         },
 
