@@ -635,6 +635,14 @@
             { "server_name": "Server 2", "url": "" }
           ]
         },
+        { "title": "NAN TV",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz0Q8Pu0EprJ5RjneVV1IfH6UQ9y3OcEyEuN3TtPZcHQ&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
 { "title": "Jagoroni Tv",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8oSJVhKn_F6PMEOMbjSiLKdHVUtMSDf1dc0raU2QWHg&s=10",
           "description": "",
