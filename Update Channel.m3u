@@ -643,6 +643,14 @@
             { "server_name": "Server 2", "url": "" }
           ]
         },
+        { "title": "Shikor TV",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp8dMtiI5EmfaacSzmNNTfVPjwtAkLNaKDwAOO7PHE_Fzxk7ZcVRu_GNd3&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/tracks-v1a1/mono.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
 { "title": "Jagoroni Tv",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8oSJVhKn_F6PMEOMbjSiLKdHVUtMSDf1dc0raU2QWHg&s=10",
           "description": "",
