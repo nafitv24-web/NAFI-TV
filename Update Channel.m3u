@@ -6107,6 +6107,15 @@
           ]
         },
         {
+          "title": "Gaan Bangla",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4jTM4jyovHp5SKYuIytMthC7I-aAcZ07RAtQMmsYDow&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://server.gaanbangladark.workers.dev/index.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
+        {
           "title": "ATN Music",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzIuiV8nk-qHZdiPBI-t_0lhaD8lHCHP_yOjuL65tUzA&s=10",
           "description": "",
