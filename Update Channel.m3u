@@ -378,6 +378,15 @@
           ]
         },
         {
+          "title": "Channel S UK",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStL8-r7ZhCcnbpzlvoj6LlTqMmV2ESo7NIqy_EMJu79A&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "S1", "url": "https://cd198.anystream.uk:9092/web/tvchsuk03/playlist.m3u8" },
+            { "server_name": "Server 2", "url": "https://torongoplus.vercel.app/tv.mp4" }
+          ]
+        },
+        {
           "title": "Channel S",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5AAXxMK6tx5sCMCctCCxf9Ta5Lt0oEr4OTtmtBzzfdg&s=10",
           "description": "",
@@ -435,15 +444,7 @@
             { "server_name": "S2", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8" }
           ]
         },
-        {
-          "title": "Nagorik",
-          "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/9/98/Logo_of_Nagorik_TV.svg/1280px-Logo_of_Nagorik_TV.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-          "description": "",
-          "sources": [
-            { "server_name": "S1", "url": "https://box.bbaria.net:8083/Nagorik_TV/video.m3u8" },
-            { "server_name": "Server 2", "url": "https://torongoplus.vercel.app/tv.mp4" }
-          ]
-        },
+        
         {
           "title": "Green TV",
           "poster": "https://i.postimg.cc/ry4QcVbh/20240822-231240.png",
