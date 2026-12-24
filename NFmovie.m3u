@@ -1,14 +1,178 @@
-#EXTINF:-1 group-title="HINDI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBJYTNss0Z-JbeYXHGArllpR92crPzEWYbJq57hyhg3A&s=10",Ek Din (Hindi)
-https://hamyra-api.aininjaibrahim.workers.dev/mlbd/stream?s=aHR0cHM6Ly9jZG4uZHJhbWFsaW5rYmQudHYvcC9UcjBLWlMwNWQ4REtRVEtFLjRoMjZ6T09MbnRmcEJxSWEzbnZxaHcyTDhST2EtZWNBeXl4WWo4VDVqYXZmRENUVWhiUXV0MU95cE1QdDhqa3g3Nlh6QndLcHoyN2UtMV82SEowWDdSVHlZZV9RUlgzWVZKMmdSX1RwYjRZbnRScUtMYW9wMEhHTHh1aVQ1N1lEcDl0MDRESUNWRHFvZWpvLjVnaUtuY2phZVNwMk9SR240dUlSaHc&fn=Hamyra+-+Ek+Din+%5BORG+Hindi%5D+-+720.mkv
+#EXTM3U
 
-#EXTINF:-1 group-title="HINDI" tvg-logo="https://image.tmdb.org/t/p/w500/vT3VllVhSFw2D7t2M91WmM7Dsqc.jpg",Keu Bole Biplobi
-https://flixhub.net/stream/movie/keu-bole-biplobi-keu-bole-dakat
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Maatrubhumi" group-title="Movies",Maatrubhumi (2026) - Hindi HDTC 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Maatrubhumi%20%282026%29%20-MovieBaaz.com-%20Hindi%20HDTC%20-CineBari.com-%20HQ%201080p.mkv
 
-#EXTINF:-1 group-title="HINDI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg6CLZkNbr_jxq-JdM_bsnPBc4ly2Dgi1LBTDa--v1gA&s=10",28 Years Later The Bone Temple 2026
-https://movie.ctgfun.com/disk1/English%20Movies/2026/28.Years.Later.The.Bone.Temple.2026.1080p.WEBRip.x264%20%5bDDN%5d/28.Years.Later.The.Bone.Temple.2026.1080p.WEBRip.x264%20%5bDDN%5d.mp4.mp4
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Scene" group-title="Movies",Scene (2026) - Dual Audio [Hindi & Tamil] 2160p 10Bit
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Scene%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Tamil%5D%20NF%20WEB-DL%20-CineBari.com-%202160p%2010Bit.mkv
 
-#EXTINF:-1 group-title="Bangla" tvg-logo="https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_iiyc1786799178.jpg",Gopal Bhar 2026
-https://cdn.dramalinkbd.tv/p/_kBBYEYxjO3Hd-RR.qssay4ugkTVwdB3qZyDavZnaEiXM5s8f8Lk63ONvOS5k-tNQ2caeEwRCOWR2STd_kumYQk03BbSZzQa8vCPrYdwZlGBnokweTnIoILK72t1ZGl2Szlww-c1xJg_qgqPVWrt7iwimEOEy5T8qL94kM7ZYXLRi7awpURrH7rY8na4dIG_R7hM.ib98uKtQnnYGLwgU6rPxAg
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Ranabaali" group-title="Movies",Ranabaali (2026) - Bangla Dubbed WEB-DL 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Ranabaali%20%282026%29%20-MovieBaaz.com-%20Bangla%20Dubbed%20WEB-DL%20-CineBari.com-%201080p.mkv
 
-#EXTINF:-1 group-title="Bangla" tvg-logo="https://pub-69b6234af505413bbeac2bbc8039195c.r2.dev/poster_54zw1785693996.jpg",Sultan Salahuddin Ayyubi 2026
-https://cdn.dramalinkbd.tv/p/527HoOAXWzDd_b2_.MyQde5Tlvw6mwO7LGjxvhO52yT5f5Q5VqJmzWtM5xfZxUFhh0d7t4UdgQK0aOkciK7Pehf2EIhRWycNNaHjxBfZB6IlX2LXxsSNI28IfOAqA-ZDnqzf6ry_ulNz9a3XGdqdS5sT9zcBgJcEatxuRPACkZJ2k5i3rrPnfOLJYkZTWwnj9PRXpHRVivqZiIM8dnR_GipAadY2cHw.PbOlDCo36fqCRIydcCsAng
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=East+of+Eden" group-title="Series",East of Eden (2026) - S01 Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/East%20of%20Eden%20%282026%29%20-MovieBaaz.com-%20S01%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=DeSu7" group-title="Movies",DeSu7 (2026) - Bangla AMZN WEB-DL 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/DeSu7%20%282026%29%20-MovieBaaz.com-%20Bangla%20AMZN%20WEB-DL%20-CineBari.com-%20HQ%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Dead-End+Job" group-title="Series",Dead-End Job (2026) - S01 Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/%5BMovieBaaz.com%5D%20-%20Dead-End%20Job%20%282026%29%20S01%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20NF%20WEB%20DL%201080p%20-%20%5BCineBari.com%5D.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Campus+Beats" group-title="Series",Campus Beats (2026) - S08 Hindi 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Campus%20Beats%20%282026%29%20-MovieBaaz.com-%20S08%20Hindi%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Blade+Runner" group-title="Series",Blade Runner (2099) - S01 Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/%5BMovieBaaz.com%5D%20-%20Blade%20Runner%20%282099%29%20S01%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20AMZN%20WEB%20DL%201080p%20-%20%5BCineBari.com%5D.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Dark" group-title="Series",Dark (2017) - S01E01-05 Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Dark%20%282017%29%20-MovieBaaz.com-%20S01E01-05%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Tandob" group-title="Movies",Tandob (2026) - Bengali ZEE5 WEB-DL 2160p 10Bit
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Tandob%20%282026%29%20-MovieBaaz.com-%20Bengali%20ZEE5%20WEB-DL%20-CineBari.com-%202160p%2010Bit.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Feu+Saga" group-title="Movies",Feu Complete Saga (2026) - Bangla Chorki WEB-DL 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/%5BMovieBaaz.com%5D%20-%20Feu%20Complete%20Saga%20%282026%29%20Bangla%20Chorki%20WEB-DL%201080p%20-%20%5BCineBari.com%5D.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Inspector+Nalinikanta+3" group-title="Series",Inspector Nalinikanta 3 (2026) - S01 Bangla Klikk WEB-DL 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Inspector%20Nalinikanta%203%20%282026%29%20-MovieBaaz.com-%20S01%20Bangla%20Klikk%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Ramayana" group-title="Movies",Ramayana Rise of a Legend (2026) - Bangla Dubbed ORG WEB-DL 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Ramayana%20Rise%20of%20a%20Legend%20%282026%29%20-MovieBaaz.com-%20Bangla%20Dubbed%20ORG%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Octopus" group-title="Series",Octopus (2026) - S01 Dual Audio [Hindi & Tamil] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Octopus%20%282026%29%20-MovieBaaz.com-%20S01%20Dual%20Audio%20%5BHindi%20%26%20Tamil%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Stalin" group-title="Movies",Stalin (2006) - Dual Audio [Hindi & Telugu] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Stalin%20%282006%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Telugu%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=O+M+Operation" group-title="Movies",O M Operation Mole Udhiram The Blood Wood (2026) - Dual Audio [Hindi & Tamil] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/O%20M%20Operation%20Mole%20Udhiram%20The%20Blood%20Wood%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Tamil%5D%20NF%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Dear+D" group-title="Movies",Dear D (2026) - Bengali HQ HDTS 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Dear%20D%20%282026%29%20-MovieBaaz.com-%20Bengali%20HQ%20HDTS%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=ENE+Repeat" group-title="Movies",ENE Repeat (2026) - Dual Audio [Hindi & Telugu] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/ENE%20Repeat%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Telugu%5D%20NF%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Eddington" group-title="Movies",Eddington (2025) - Dual Audio [Hindi & English] BluRay 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Eddington%20%282025%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20BluRay%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=G+O+A+T" group-title="Movies",G O A T (2026) - Dual Audio [Hindi & Telugu] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/G%20O%20A%20T%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Telugu%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Bachelor+Point" group-title="Series",Bachelor Point (2025) - S05E135-140 Bangla BongoBD 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/%5BMovieBaaz.com%5D%20-%20Bachelor%20Point%20%282025%29%20S05E135-140%20Bangla%20BongoBD%20WEB%20DL%201080p%20-%20%5BCineBari.com%5D.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Chaalchitro" group-title="Series",Chaalchitro The Ekchala Murders (2026) - S01 Bengali Hoichoi 2160p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Chaalchitro%20The%20Ekchala%20Murders%20%282026%29%20-MovieBaaz.com-%20S01%20Bengali%20Hoichoi%20WEB-DL%20-CineBari.com-%202160p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Avengers+Doomsday" group-title="Movies",Avengers Doomsday (2026) - Dual Audio [Hindi & English] HDTC 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Avengers%20Doomsday%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20HDTC%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Queens" group-title="Series",Queens (2026) - S01 Complete Bengali Amazon 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/%5BMovieBaaz.com%5D%20-Queens%20%282026%29%20S01%20Complete%20Bengali%20Amazon%20WEB-DL%201080p-%20%5BCineBari.com%5D.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Takkar" group-title="Movies",Takkar (2023) - Dual Audio [Hindi & Tamil] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Takkar%20%282023%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Tamil%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Pehla+Pyaar" group-title="Movies",Pehla Pyaar Doosri Baar (2026) - Hindi 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Pehla%20Pyaar%20Doosri%20Baar%20%282026%29%20-MovieBaaz.com-%20Hindi%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Beporoya" group-title="Movies",Beporoya (2026) - Bengali PRE-HD 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Beporoya%20%282026%29%20-MovieBaaz.com-%20Bengali%20PRE-HD%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Kill+Me+Again" group-title="Movies",Kill Me Again (2025) - Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Kill%20Me%20Again%20%282025%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Killer" group-title="Movies",Killer (2026) - Dual Audio [Hindi & Telugu] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Killer%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Telugu%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Rise+of+the+Conqueror" group-title="Movies",Rise of the Conqueror (2026) - Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Rise%20of%20the%20Conqueror%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20AMZN%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Dune+Part+Three" group-title="Movies",Dune Part Three (2026) - Hindi Dubbed HDTC 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Dune%20Part%20Three%20%282026%29%20-MovieBaaz.com-%20Hindi%20Dubbed%20HDTC%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Your+Mother" group-title="Movies",Your Mother Your Mother Your Mother (2026) - Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Your%20Mother%20Your%20Mother%20Your%20Mother%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Love+Lottery" group-title="Movies",Love Lottery (2026) - Hindi 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Love%20Lottery%20%282026%29%20-MovieBaaz.com-%20Hindi%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Pluto" group-title="Movies",Pluto (2026) - Dual Audio [Hindi & Malayalam] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Pluto%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Malayalam%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Haal" group-title="Movies",Haal (2025) - Dual Audio [Hindi & Malayalam] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Haal%20%282025%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Malayalam%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Shey+Toh+Aajo+Bojhena" group-title="Movies",Shey Toh Aajo Bojhena (2026) - Bengali HQ PRE-HD 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Shey%20Toh%20Aajo%20Bojhena%20%282026%29%20-MovieBaaz.com-%20Bengali%20HQ%20PRE-HD%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Chor+Nikal+Ke+Bhaga+2" group-title="Movies",Chor Nikal Ke Bhaga 2 (2026) - Hindi 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Chor%20Nikal%20Ke%20Bhaga%202%20%282026%29%20-MovieBaaz.com-%20Hindi%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Tu+Hai+Meri+Kiran" group-title="Movies",Tu Hai Meri Kiran (2026) - Hindi 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Tu%20Hai%20Meri%20Kiran%20%282026%29%20-MovieBaaz.com-%20Hindi%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Sengkolo" group-title="Movies",Sengkolo The Catastrophe of One Suro (2026) - Dual Audio [Hindi & Indonesian] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Sengkolo%20The%20Catastrophe%20of%20One%20Suro%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Indonesian%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Udta+Teer" group-title="Movies",Udta Teer (2026) - Hindi NF WEB-DL 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Udta%20Teer%20%282026%29%20-MovieBaaz.com-%20Hindi%20NF%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=12+Dates+of+Christmas" group-title="Movies",The 12 Dates Of Christmas (2026) - Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/The%2012%20Dates%20Of%20Christmas%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Uppercut" group-title="Series",Uppercut (2026) - S01 Bengali ZEE5 WEB-DL 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Uppercut%20%282026%29%20-MovieBaaz.com-%20S01%20Bengali%20ZEE5%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Bishwanno" group-title="Movies",Bishwanno (2026) - Bangla WEB-DL 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Bishwanno%20%282026%29%20-MovieBaaz.com-%20Bangla%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Mangolik" group-title="Series",Mangolik (2026) - S01 Bengali Hoichoi 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/%5BMovieBaaz.com%5D%20-%20Mangolik%20%282026%29%20S01%20Bengali%20Hoichoi%20WEB-DL%201080p%20-%20%5BCineBari.com%5D.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Infiltrate" group-title="Movies",Infiltrate (2026) - Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Infiltrate%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Man+Finds+Tape" group-title="Movies",Man Finds Tape (2025) - Dual Audio [Hindi & English] BluRay 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Man%20Finds%20Tape%20%282025%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20BluRay%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Pyaade" group-title="Movies",Pyaade (2026) - Hindi HDTC 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Pyaade%20%282026%29%20-MovieBaaz.com-%20Hindi%20HDTC%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Ray+Gunn" group-title="Movies",Ray Gunn (2026) - Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Ray%20Gunn%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20NF%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Hail+Mary" group-title="Movies",Hail Mary (2026) - Dual Audio [Hindi & Malayalam] 720p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Hail%20Mary%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Malayalam%5D%20-CineBari.com-%20720p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=The+Chosen" group-title="Movies",The Chosen The Three Kings (2026) - Dual Audio [Hindi & English] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/The%20Chosen%20The%20Three%20Kings%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Tormento" group-title="Movies",Tormento (2026) - Dual Audio [Hindi & Spanish] 1080p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Tormento%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Spanish%5D%20AMZN%20WEB-DL%20-CineBari.com-%201080p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=The+Eken" group-title="Series",The Eken Kerala e Kurukshetra (2026) - Bangla Hoichoi 720p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/The%20Eken%20Kerala%20e%20Kurukshetra%20%282026%29%20-MovieBaaz.com-%20Bangla%20Hoichoi%20WEB%20DL%20-CineBari.com-%20720p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Bhramastra" group-title="Series",Bhramastra (2026) - S01 Bangla Klikk 720p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Bhramastra%20%282026%29%20-MovieBaaz.com-%20S01%20Bangla%20Klikk%20WEB-DL%20-CineBari.com-%20720p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Ramam+Raghavam" group-title="Movies",Ramam Raghavam (2025) - Dual Audio [Hindi & Telugu] 720p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Ramam%20Raghavam%20%282025%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20Telugu%5D%20-CineBari.com-%20720p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Citizen+Vigilante" group-title="Movies",Citizen Vigilante (2026) - Dual Audio [Hindi & English] BluRay 480p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/Citizen%20Vigilante%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20BluRay%20-CineBari.com-%20480p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=The+Further+Mis-Adventures" group-title="Movies",The Further Mis-Adventures of Cliff Booth (2026) - Dual Audio [Hindi & English] 720p
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/The%20Further%20Mis-Adventures%20of%20Cliff%20Booth%20%282026%29%20-MovieBaaz.com-%20Dual%20Audio%20%5BHindi%20%26%20English%5D%20-CineBari.com-%20720p.mkv
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Ranabaali+HLS" group-title="HLS",Ranabaali (2026) - HLS Video
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/ranabaali-2026--moviebaaz-com--bangla-dubbed-web-dl--cinebari-com--108-0362411f3a-v4/video.m3u8
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Ranabaali+Audio" group-title="HLS",Ranabaali (2026) - HLS Audio
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/ranabaali-2026--moviebaaz-com--bangla-dubbed-web-dl--cinebari-com--108-0362411f3a-v4/audio_0.m3u8
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/300x450?text=Ranabaali+Sub" group-title="HLS",Ranabaali (2026) - HLS Subtitle
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/ranabaali-2026--moviebaaz-com--bangla-dubbed-web-dl--cinebari-com--108-0362411f3a-v4/sub_0.m3u8
