@@ -52,8 +52,8 @@
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGFVQX3hXUtTTgwmRcWrehYFkfjeSiyHSSn1OCbWR6Yg&s",
           "description": "",
           "sources": [
-           { "server_name": "S1", "url": "http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BTV.NEWS&sm=.m3u8" },
-           { "server_name": "S2", "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8" },
+           { "server_name": "S1", "url": "http://7890abc.homes/live/1234567/7654321/1369510.ts" },
+           { "server_name": "S2", "url": "http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BTV.NEWS&sm=.m3u8" },
            { "server_name": "S3", "url": "https://robitv.com/rn/http://103.141.70.136:8080//bdtv/restrem/13.m3u8" },
             { "server_name": "S4", "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8" }
           ]
