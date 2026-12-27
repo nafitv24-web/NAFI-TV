@@ -6125,6 +6125,15 @@
           ]
         },
         {
+          "title": "MY TV Music",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbFVummpHGbCtZeV9lXPrXMMQIayaKVo5E446pNhJLo1q-QjG7Z2ieQhs&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://cdn.tollyboxbd.fun/hls/drm_custom_mytv/master.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
+        {
           "title": "ATN Music",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzIuiV8nk-qHZdiPBI-t_0lhaD8lHCHP_yOjuL65tUzA&s=10",
           "description": "",
