@@ -644,6 +644,14 @@
             { "server_name": "Server 2", "url": "" }
           ]
         },
+        { "title": "NN24 TV",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQLFd_5PWNe1lgTLfL4DvUAP9I3HjPGU_IUslW1p9V1Q&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8" },
+            { "server_name": "Server 2", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8" }
+          ]
+        },
         { "title": "NAN TV",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz0Q8Pu0EprJ5RjneVV1IfH6UQ9y3OcEyEuN3TtPZcHQ&s=10",
           "description": "",
