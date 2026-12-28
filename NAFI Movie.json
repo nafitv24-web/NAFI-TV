@@ -372,7 +372,25 @@
             
           ]
         },
-  
+        
+  {
+          "title": "Van Helsing BANGLA HINDI",
+          "language": "Bangla",
+          "year": "2026",
+          "rating": "8.0",
+          "poster": "https://image.tmdb.org/t/p/w300/wo9gLujoLuPwqrZ6C3b2N29Rp4I.jpg",
+          "description": "ঐতিহাসিক অ্যাকশন ও ড্রামা সিরিজ/মুভি।",
+          "sources": [
+            {
+              "server_name": "BANGLA",
+              "url": "https://vz-817815b8-518.b-cdn.net/4785322a-d2af-4eaa-8f2a-582425724cf2/playlist.m3u8"
+            },
+            {
+              "server_name": "HINDI",
+              "url": "https://vz-817815b8-518.b-cdn.net/97c80cb8-2951-4a45-9de6-b8c77c005c93/playlist.m3u8"
+            }
+          ]
+        },
         {
           "title": "Gunday 2014 Bangla Dubbed",
           "language": "Bangla Dubbed",
