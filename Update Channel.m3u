@@ -620,6 +620,14 @@
             { "server_name": "Server 2", "url": "" }
           ]
         },
+        { "title": "LTV",
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeXe9rnWiRn90IsvZXPljzsRRZIcZ8PBiYmZ3R46eJ9A&s=10",
+          "description": "",
+          "sources": [
+            { "server_name": "Server 1", "url": "https://edge.ottking.com.bd:8182/-LTV-/index.m3u8" },
+            { "server_name": "Server 2", "url": "" }
+          ]
+        },
 { "title": "KTV Bangla",
           "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJFGeZ8tGgdc5D8U_6MxIRovkacT5XOq62-r7sVh5nMA&s=10",
           "description": "",
