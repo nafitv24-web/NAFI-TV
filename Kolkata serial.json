@@ -1,50 +1,218 @@
-[
-  {
-    "id": "bstar-01",
-    "title": "Episode 01",
-    "group": "Split Streams",
-    "poster": "https://example.com/posters/episode-01.jpg",
-    "video": "https://upos-bstar1-mirrorakam.akamaized.net/iupxcodeboss/31/rc/n261209ad21amgkqigsdut2oe5dorc31-1-111210110000.m4s?e=ig8euxZM2rNcNbdlhoNvNC8BqJIzNbfq9rVEuxTEnE8L5F6VnEsSTx0vkX8fqJeYTj_lta53NCM=&deadline=1797776063&gen=playurlv3&os=akam&trid=8a4c5a1490ba4ceb826be85067ccc680i&mid=0&uipk=5&nbs=1&oi=1736112852&platform=html5&upsig=77d4f7bc72c511895470e36aff06ff22&uparams=e,deadline,gen,os,trid,mid,uipk,nbs,oi,platform&hdnts=exp=1797776063~hmac=59f76f4531075ba33d335bb9f1f896c4da59feaf0ba61852b49a4c80ddc2a07d&bvc=vod&orderid=0,2&logo=00000000&f=i_0_0",
-    "audio": "https://upos-bstar1-mirrorakam.akamaized.net/iupxcodeboss/31/rc/n261209ad21amgkqigsdut2oe5dorc31-1-1c1301000023.m4s?e=ig8euxZM2rNcNbdlhoNvNC8BqJIzNbfq9rVEuxTEnE8L5F6VnEsSTx0vkX8fqJeYTj_lta53NCM=&oi=1736112852&trid=8a4c5a1490ba4ceb826be85067ccc680i&uipk=5&nbs=1&gen=playurlv3&platform=html5&deadline=1797776063&os=akam&mid=0&upsig=5399dc87ab362166e0809c36b635afc8&uparams=e,oi,trid,uipk,nbs,gen,platform,deadline,os,mid&hdnts=exp=1797776063~hmac=902753ad3ff5d6c29f7dbb7acae3294478ef26f9b9d993905c3fc72c057b424d&bvc=vod&orderid=0,2&logo=00000000&f=i_0_0",
-    "headers": {
-      "Referer": "https://www.bilibili.tv/",
-      "User-Agent": "Mozilla/5.0"
-    }
-  },
-  {
-    "id": "bstar-02",
-    "title": "Episode 02",
-    "group": "Split Streams",
-    "poster": "https://example.com/posters/episode-02.jpg",
-    "video": "https://example.com/streams/episode-02-video.m4s",
-    "audio": "https://example.com/streams/episode-02-audio.m4s",
-    "headers": {
-      "Referer": "https://www.bilibili.tv/",
-      "User-Agent": "Mozilla/5.0"
-    }
-  },
-  {
-    "id": "bstar-03",
-    "title": "Episode 03",
-    "group": "Donghua",
-    "poster": "https://example.com/posters/episode-03.jpg",
-    "video": "https://example.com/streams/episode-03-video.m4s",
-    "audio": "https://example.com/streams/episode-03-audio.m4s",
-    "headers": {
-      "Referer": "https://www.bilibili.tv/",
-      "User-Agent": "Mozilla/5.0"
-    }
-  },
-  {
-    "id": "bstar-04",
-    "title": "Episode 04",
-    "group": "Anime Classics",
-    "poster": "https://example.com/posters/episode-04.jpg",
-    "video": "https://example.com/streams/episode-04-video.m4s",
-    "audio": "https://example.com/streams/episode-04-audio.m4s",
-    "headers": {
-      "Referer": "https://www.bilibili.tv/",
-      "User-Agent": "Mozilla/5.0"
-    }
-  }
-]
+#EXTM3U
+
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/TndtrtGfsdhGFSB/index.m3u8
+#EXTINF:-1 group-title="Other",Channel I
+https://tvsen6.aynaott.com/FNHpYdAfsdrhgAd/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/ba47dHpDk3dyjn/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/tK2BNdfsdtryndtASF/index.m3u8
+#EXTINF:-1 group-title="Other",Channel 24
+https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/y4mEVZNAfgjhhdf45/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/dsrhshRAfAv/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynaott.com (M3U8 #19)
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Barir_Choto_Chele_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynaott.com (M3U8 #20)
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Digital_Hablu_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynaott.com (M3U8 #21)
+https://vods2.aynaott.com/vod/bangla/drama/gseries/exclusive/Amader_Pasher_Barita/Amader_Pasher_Barita_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #22)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/2025/Megh_Na_Chaitei_Bristi_(2025).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #23)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/exclusive/Sweet_Crush/Sweet_Crush_full_drama.mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynaott.com (M3U8 #24)
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Vul_Naki_Prem_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynaott.com (M3U8 #25)
+https://vods2.aynaott.com/vod/bangla/drama/gseries/exclusive/dakpion/Dakpion_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynaott.com (M3U8 #26)
+https://vods2.aynaott.com/vod/bangla/drama/gseries/exclusive/Punorabritti/Punorabritti_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #27)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/exclusive/Poroma_Sundori/Poroma_Sundori_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynaott.com (M3U8 #28)
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Tomaroi_Thakbo_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #29)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/2019/Paparazzi_(2019).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #30)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/exclusive/Songsar_Amar_Bhalo_Lage_Na/Ayna_Full_Drama_mini.mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #31)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/2026/Chawa_Pawa_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",x36xhzz
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #33)
+https://vods2.aynascope.net/vod/movies/anime/Your_Name_(2016).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #34)
+https://vods2.aynascope.net/vod/movies/anime/Frozen_(2013).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #35)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/2020/Ashikkhito_(2020).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #36)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/2019/Ranjana_Ami_Abar_Ashbo_(2019).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynaott.com (M3U8 #37)
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Double_Pressure_(2026).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",vods2.aynascope.net (M3U8 #38)
+https://vods2.aynascope.net/vod/bangla/drama/gseries/2020/Beche_Thak_Bhalobasha_(2020).mp4/index.m3u8
+#EXTINF:-1 group-title="Other",Gazi TV
+https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen7.aynaott.com/sdruntsAFfgg/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen7.aynaott.com/tsn1/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen7.aynaott.com/tsn2/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen7.aynaott.com/tsn3/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen7.aynaott.com/shagor-backup/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen7.aynaott.com/espn/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://cdn-6.pishow.tv/live/13/master.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/golfchavgsgADf/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/AfafgAdoetRfdgynf/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/rELXJLYUFGULIKkgytni/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/tnuxfnunffynyuGSTB/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/N8Xfbsdh7654HFGAD/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/AQLYTPfXtjm5x7zj7AsM/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgn/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/Xehy3ZqZ/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen5.aynaott.com/u3LkNQ7UHhFX/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen6.aynaott.com/xjkX3euD/index.m3u8
+#EXTINF:-1 group-title="Other",Live Tvs
+https://tvsen7.aynaott.com/BBCNews/index.m3u8
+#EXTINF:-1 group-title="Other",Hindi Movie Classic 24
+https://vods2.aynaott.com/hindimovies/index.m3u8
+#EXTINF:-1 group-title="Other",Disney Channel
+https://tvsen7.aynaott.com/disney/index.m3u8
+#EXTINF:-1 group-title="Other",Goldmines Movies
+https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8
+#EXTINF:-1 group-title="Other",Manoranjan Movies
+https://tvsen6.aynaott.com/vhu6qz5N/index.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Barir_Choto_Chele_(2026).mp4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Digital_Hablu_(2026).mp4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://vods2.aynaott.com/vod/bangla/drama/gseries/exclusive/Amader_Pasher_Barita/Amader_Pasher_Barita_(2026).mp4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Vul_Naki_Prem_(2026).mp4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://vods2.aynaott.com/vod/bangla/drama/gseries/exclusive/dakpion/Dakpion_(2026).mp4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://vods2.aynaott.com/vod/bangla/drama/gseries/exclusive/Punorabritti/Punorabritti_(2026).mp4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Tomaroi_Thakbo_(2026).mp4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",193039199_mp4_h264_aac_hd_7
+https://test-streams.mux.dev/x36xhzz/url_0/193039199_mp4_h264_aac_hd_7.m3u8
+#EXTINF:-1 group-title="Other",193039199_mp4_h264_aac_ld_7
+https://test-streams.mux.dev/x36xhzz/url_2/193039199_mp4_h264_aac_ld_7.m3u8
+#EXTINF:-1 group-title="Other",193039199_mp4_h264_aac_7
+https://test-streams.mux.dev/x36xhzz/url_4/193039199_mp4_h264_aac_7.m3u8
+#EXTINF:-1 group-title="Other",193039199_mp4_h264_aac_hq_7
+https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
+#EXTINF:-1 group-title="Other",193039199_mp4_h264_aac_fhd_7
+https://test-streams.mux.dev/x36xhzz/url_8/193039199_mp4_h264_aac_fhd_7.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://vods2.aynaott.com/vod/bangla/drama/gseries/2026/Double_Pressure_(2026).mp4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen5.aynaott.com/TndtrtGfsdhGFSB/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/FNHpYdAfsdrhgAd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen5.aynaott.com/tgUzrtunAF/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen5.aynaott.com/ba47dHpDk3dyjn/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/da6WMXAks547t/tracks-a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen5.aynaott.com/xftySRGEbmGTSB/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/KGdZEdA7qzsd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/EWDrV5QskaARBN/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen5.aynaott.com/tK2BNdfsdtryndtASF/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/ebbynsyhdbxc/tracks-a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/y4mEVZNAfgjhhdf45/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/pF66TkzxfnunGS/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Other",mono.ts
+https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/tracks-v1a1/mono.ts.m3u8
