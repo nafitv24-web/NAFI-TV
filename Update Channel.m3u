@@ -144,7 +144,7 @@
           "description": "",
           "sources": [
             { "server_name": "S1", "url": "https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8" },
-            { "server_name": "Server 2", "url": "https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8" }
+            { "server_name": "Server 2", "url": "http://31.42.176.223/live.ts?channelId=107&deviceMac=00:1A:79:22:59:59" }
           ]
         },
         
