@@ -384,7 +384,7 @@
           "description": "",
           "sources": [
             { "server_name": "S1", "url": "https://cd198.anystream.uk:9092/web/tvchsuk03/playlist.m3u8" },
-            { "server_name": "Server 2", "url": "https://torongoplus.vercel.app/tv.mp4" }
+            { "server_name": "Server 2", "url": "" }
           ]
         },
         {
@@ -394,7 +394,7 @@
           "sources": [
             { "server_name": "S1", "url": "" },
            { "server_name": "S2", "url": "https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8" },
-          { "server_name": "S3", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/index.m3u8" },
+          { "server_name": "S3", "url": "http://tv.cloudcdn.me/live.ts?channelId=91&deviceMac=00:1A:79:07:8F:8E" },
          { "server_name": "S4", "url": "" }
           ]
         },
