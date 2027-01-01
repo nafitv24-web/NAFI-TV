@@ -451,7 +451,7 @@
           "poster": "https://i.postimg.cc/ry4QcVbh/20240822-231240.png",
           "description": "",
           "sources": [
-            { "server_name": "S1", "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/index.m3u8" },
+            { "server_name": "S1", "url": "https://ziboplay.co/streambd.php/greentvbd" },
             { "server_name": "S2", "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8" }
           ]
         },
